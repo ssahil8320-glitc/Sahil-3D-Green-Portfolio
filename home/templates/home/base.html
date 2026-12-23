@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sahil Sharma - Python and Django Developer Portfolio">
+  <title>{% block title %}Sahil Sharma | Portfolio{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'home/css/style.css' %}">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="{% url 'home' %}"><span class="brand-mark">✦</span><span><b>Sahil Sharma</b><small>Dream · Code · Create</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="{% url 'home' %}#home">Home</a><a href="{% url 'about' %}">About</a>
+      <a href="{% url 'skills' %}">Skills</a><a href="{% url 'projects' %}">Projects</a>
+      <a href="{% url 'home' %}#resume">Resume</a><a class="nav-cta" href="{% url 'contact' %}">Let's Talk ↗</a>
+    </nav>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer class="footer"><div><a class="brand footer-brand" href="{% url 'home' %}"><span class="brand-mark">✦</span><span><b>Sahil Sharma</b><small>Dream · Code · Create</small></span></a><p>Building ideas into useful digital experiences.</p></div><p>© 2026 Sahil Sharma. All rights reserved.</p></footer>
+  <script src="{% static 'home/js/main.js' %}"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Apna resume PDF is folder me resume.pdf naam se rakhein, tab Download Resume button kaam karega.
